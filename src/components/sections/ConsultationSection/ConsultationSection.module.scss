@@ -1,0 +1,64 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: 6rem 0;
+}
+
+.bgWrapper {
+  position: absolute;
+  inset: 0;
+}
+
+.bgImage {
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 64, 0.8); // эквивалент bg-navy/80
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.inner {
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+.title {
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+
+  @media (min-width: 768px) {
+    font-size: 3rem;
+  }
+}
+
+.text {
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.button {
+  height: 3.5rem;
+  padding: 0 2rem;
+  background-color: #000080; // bg-navy
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+
+  &:hover {
+    background-color: rgba(0, 0, 128, 0.9);
+  }
+}

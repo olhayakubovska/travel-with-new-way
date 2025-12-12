@@ -1,0 +1,46 @@
+.searchBarWrapper {
+  position: relative;
+  z-index: 20;
+  margin-top: -4rem; // -mt-16
+  padding: 0 1rem;
+
+  .container {
+    margin: 0 auto;
+    max-width: 1280px;
+
+    .searchBar {
+      background-color: #ffffff;
+      border-radius: 1rem; // rounded-2xl
+      padding: 1.5rem; // p-6
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); // shadow-2xl
+
+      display: grid;
+      gap: 1rem; // gap-4
+      grid-template-columns: repeat(1, 1fr);
+
+      @media (min-width: 768px) {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .searchSelect {
+        height: 3.5rem; // h-14
+        border: 2px solid #d1d5db; // border-2 gray-300
+        font-size: 1rem; // text-base
+        font-weight: 500; // font-medium
+      }
+
+      .searchButton {
+        height: 3.5rem;
+        background-color: #f97316; // bg-orange
+        font-size: 1rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+          background-color: rgba(249, 115, 22, 0.9); // hover:bg-orange/90
+        }
+      }
+    }
+  }
+}

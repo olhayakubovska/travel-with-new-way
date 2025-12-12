@@ -1,0 +1,92 @@
+.container {
+  position: relative;
+  padding: 4rem 0;
+}
+
+.verticalLine {
+  position: absolute;
+  top: 0;
+  left: 2rem;
+  width: 2px;
+  height: 100%;
+  background-color: #cbd5e1; // аналог border-color
+}
+
+.svgLine {
+  position: absolute;
+  top: 0;
+  left: 2rem;
+  height: 100%;
+  width: 2px;
+}
+
+.days {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.dayItem {
+  position: relative;
+  padding-left: 5rem;
+}
+
+.icon {
+  position: absolute;
+  top: 0;
+  left: 1.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #f97316; // primary color
+  border-radius: 50%;
+  background-color: #ffffff; // background
+}
+
+.iconSvg {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #f97316;
+}
+
+.card {
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.cardHeader {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  align-items: center;
+}
+
+.dayBadge {
+  background-color: #f97316;
+  color: #ffffff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.location {
+  font-size: 0.875rem;
+  color: #64748b; // muted foreground
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1e293b; // card foreground
+}
+
+.description {
+  font-size: 0.875rem;
+  color: #64748b;
+}

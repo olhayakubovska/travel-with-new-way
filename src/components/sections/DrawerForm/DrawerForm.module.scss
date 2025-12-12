@@ -1,0 +1,91 @@
+.drawerBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background-color: rgba(255, 255, 255, 0.8); // bg-background/80
+  backdrop-filter: blur(4px);
+}
+
+.drawerContainer {
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 50;
+  height: 100%;
+  width: 100%;
+  overflow-y: auto;
+  background-color: #fff; // bg-card
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  @media (min-width: 768px) {
+    width: 500px; // md:w-[500px]
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem; // p-6
+  border-bottom: 1px solid #e0e0e0; // border-border
+}
+
+.title {
+  font-family: 'Inter', sans-serif; // font-heading
+  font-size: 1.5rem; // text-2xl
+  font-weight: 600;
+  color: #111; // text-card-foreground
+}
+
+.closeButton {
+  background: transparent;
+  color: #111; // text-card-foreground
+  &:hover {
+    background: #f0f0f0; // hover:bg-accent
+    color: #000;
+  }
+}
+
+.form {
+  padding: 1.5rem; // p-6
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; // space-y-6
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; // space-y-2
+}
+
+.label {
+  font-size: 0.875rem; // text-sm
+  font-weight: 500;
+  color: #111; // text-card-foreground
+}
+
+.input,
+.textarea {
+  width: 100%;
+  border: 1px solid #ccc; // border-input
+  border-radius: 0.375rem; // rounded-md
+  padding: 0.5rem 0.75rem; // px-3 py-2
+  background: #fff; // bg-background
+  color: #111; // text-foreground
+  &:focus {
+    outline: 2px solid #3b82f6; // focus:ring-1 ring-primary
+  }
+}
+
+.submitButton {
+  width: 100%;
+  background-color: #3b82f6; // bg-primary
+  color: #fff; // text-primary-foreground
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  &:hover {
+    background-color: #2563eb; // hover:bg-secondary
+  }
+}

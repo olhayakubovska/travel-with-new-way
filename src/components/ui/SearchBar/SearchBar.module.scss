@@ -1,0 +1,48 @@
+.wrapper {
+  position: relative;
+  z-index: 20;
+  margin-top: -4rem;
+  padding: 0 1rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(1, 1fr);
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.selectTrigger {
+  height: 3.5rem;
+  border: 2px solid #d1d5db;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.button {
+  height: 3.5rem;
+  background-color: #f97316;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+
+  &:hover {
+    background-color: rgba(249, 115, 22, 0.9);
+  }
+}

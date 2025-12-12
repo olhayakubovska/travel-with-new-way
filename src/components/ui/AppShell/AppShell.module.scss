@@ -1,0 +1,20 @@
+.appShell {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  display: flex;
+  flex-direction: column;
+}
+
+.layout {
+  display: flex;
+}
+
+.main {
+  flex: 1;
+  margin-left: 0; // mobile
+
+  @media (min-width: 1024px) {
+    margin-left: 16rem; // 256px = ширина сайдбара
+  }
+}
